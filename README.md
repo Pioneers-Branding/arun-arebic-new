@@ -1,5 +1,40 @@
 # Dr. Arun Saroha — PHP site
 
+## Arab-patient pages (`/treatment-in-india/...`)
+
+658 server-rendered pages for patients from the 22 Arab countries — country hubs, treatment ×
+country pages and city pages. Unlike the canvas pages below, these are plain PHP: the full content,
+meta tags and JSON-LD are in the first HTML response. Strategy and status: `docs/ARAB-SEO-PLAN.md`.
+
+```bash
+php -S localhost:8000 tools/dev-router.php   # behaves like Vercel (static first, then api/index.php)
+```
+
+| What | Where |
+|------|-------|
+| Domain, phone, lead delivery, analytics IDs, indexing waves | `includes/geo-config.php` (or env vars of the same name) |
+| Country names, cities, launch wave, intro copy | `data/countries.php` |
+| Visa route, flights, Indian missions (researched, re-check every 6 months) | `data/country-facts.php` |
+| Hospital stay, time in India, fit-to-fly, documents, cost factors | `data/treatment-travel.php` — **needs Dr. Saroha's review** |
+| Treatment copy | `services-data.js` → run `node tools/export-services.mjs` to refresh `data/services.json` |
+| Page templates | `templates/geo-*.php`, shared parts in `includes/geo-layout.php` |
+| Lead form handler | `lead.php` → `/thank-you` |
+
+**Live domain:** `https://xn------8yereac8dsaecth9swb6bxagcgf7a.com` (البروفيسور-د-أرون-ساروها.com),
+served by LiteSpeed, so `.htaccess` does the routing. `SITE_URL` defaults to it; for local testing
+run with `SITE_URL=http://localhost:8000` so links stay local.
+
+**Leads:** on this host every submission is appended to `storage/leads.csv` (web access blocked,
+git-ignored). Add a second channel so the team is notified instantly: `LEAD_WEBHOOK_URL`
+(CRM / Google Sheets / Pabbly) or `LEAD_MAIL_ENABLED` + `LEAD_MAIL_TO` in `includes/geo-config.php`.
+If no channel succeeds, the lead is written to the PHP error log as `[LEAD-UNDELIVERED]`.
+
+To index the next wave of countries set `GEO_INDEX_WAVES` to `'1,2'`.
+
+---
+
+## Canvas pages
+
 The Arabic (RTL) site converted from the original `.dc.html` design canvas to plain PHP
 with shared includes and one external stylesheet.
 

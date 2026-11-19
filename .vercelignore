@@ -3,3 +3,6 @@
 .git
 .ds_store
 _ds/
+docs/
+tools/
+storage/

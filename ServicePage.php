@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -178,6 +178,7 @@
         </div>
 
         <a href="gallery.php" style="white-space:nowrap;padding:8px 12px;border-radius:8px;font-family:Cairo;font-weight:700;font-size:14.5px;color:#dce8f6;" style-hover="background:rgba(255,255,255,.14);color:#fff;">معرض الصور</a>
+        <a href="/treatment-in-india" style="white-space:nowrap;padding:8px 12px;border-radius:8px;font-family:Cairo;font-weight:700;font-size:14.5px;color:#dce8f6;" style-hover="background:rgba(255,255,255,.14);color:#fff;">المرضى العرب</a>
       </nav>
 
       <div style="display:flex;align-items:center;gap:14px;flex-shrink:0;">
@@ -223,6 +224,7 @@
         </details>
 
         <a href="gallery.php" onClick="{{ closeMenu }}" style="padding:10px 14px;border-radius:10px;font-family:Cairo;font-weight:700;font-size:15px;color:#31435a;text-decoration:none;" style-hover="background:#eaf2fb;color:#0e4d8c;">معرض الصور</a>
+        <a href="/treatment-in-india" onClick="{{ closeMenu }}" style="padding:10px 14px;border-radius:10px;font-family:Cairo;font-weight:700;font-size:15px;color:#31435a;text-decoration:none;" style-hover="background:#eaf2fb;color:#0e4d8c;">المرضى العرب</a>
       </nav>
     </sc-if>
   </header>
@@ -666,18 +668,23 @@
             </a>
           </div>
         </div>
-        <form onSubmit="{{ onSubmit }}" style="background:#fff;border-radius:24px;padding:32px;box-shadow:0 30px 70px -30px rgba(12,35,64,.4);">
+        <form action="/lead" method="post" style="background:#fff;border-radius:24px;padding:32px;box-shadow:0 30px 70px -30px rgba(12,35,64,.4);">
           <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;">
             <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;"><span>الاسم الكامل <span style="color:#0e9e90;">*</span></span>
-              <input type="text" required="required" placeholder="الاسم الكامل" style="width:100%;padding:13px 15px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15px;color:#22303f;background:#f9fbfe;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
+              <input type="text" name="name" required="required" maxlength="120" placeholder="الاسم الكامل" style="width:100%;padding:13px 15px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15px;color:#22303f;background:#f9fbfe;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
             </label>
             <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;"><span>الهاتف / واتساب <span style="color:#0e9e90;">*</span></span>
-              <input type="tel" required="required" dir="ltr" placeholder="+91 xxxxx xxxxx" style="width:100%;padding:13px 15px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15px;color:#22303f;background:#f9fbfe;text-align:right;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
+              <input type="tel" name="phone" required="required" maxlength="30" dir="ltr" placeholder="+964 / +966 / +971 ..." style="width:100%;padding:13px 15px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15px;color:#22303f;background:#f9fbfe;text-align:right;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
             </label>
           </div>
-          <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;margin-top:16px;">الرسالة / وصف الحالة
-            <textarea rows="4" placeholder="اشرح حالتك والأعراض التي تعاني منها باختصار..." style="width:100%;padding:13px 15px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15px;color:#22303f;background:#f9fbfe;resize:vertical;line-height:1.7;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);"></textarea>
+          <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;margin-top:16px;"><span>الدولة <span style="color:#0e9e90;">*</span></span>
+            <select name="country" required="required" style="width:100%;padding:13px 15px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15px;color:#22303f;background:#f9fbfe;"><option value="">اختر دولتك</option><option value="saudi-arabia">السعودية</option><option value="uae">الإمارات</option><option value="qatar">قطر</option><option value="kuwait">الكويت</option><option value="bahrain">البحرين</option><option value="oman">عُمان</option><option value="yemen">اليمن</option><option value="iraq">العراق</option><option value="jordan">الأردن</option><option value="lebanon">لبنان</option><option value="syria">سوريا</option><option value="palestine">فلسطين</option><option value="egypt">مصر</option><option value="sudan">السودان</option><option value="somalia">الصومال</option><option value="djibouti">جيبوتي</option><option value="comoros">جزر القمر</option><option value="libya">ليبيا</option><option value="tunisia">تونس</option><option value="algeria">الجزائر</option><option value="morocco">المغرب</option><option value="mauritania">موريتانيا</option><option value="other">دولة أخرى</option></select>
           </label>
+          <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;margin-top:16px;">الرسالة / وصف الحالة
+            <textarea name="message" rows="4" maxlength="2000" placeholder="اشرح حالتك والأعراض التي تعاني منها باختصار..." style="width:100%;padding:13px 15px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15px;color:#22303f;background:#f9fbfe;resize:vertical;line-height:1.7;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);"></textarea>
+          </label>
+          <input type="hidden" name="treatment" value="{{ formTreatment }}">
+          <input type="hidden" name="page" value="{{ formPage }}">
           <button type="submit" style="width:100%;margin-top:20px;display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,#1466b8,#0e4d8c);color:#fff;padding:16px;border:none;border-radius:14px;font-family:Cairo;font-weight:800;font-size:16.5px;cursor:pointer;box-shadow:0 16px 34px -12px rgba(20,102,184,.65);" style-hover="filter:brightness(1.08);transform:translateY(-1px);">إرسال طلب الاستشارة
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 4 3 11l6 2 2 6 9-15Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
           </button>
@@ -876,9 +883,7 @@ class Component extends DCLogic {
       const list = mod.SERVICES || [];
       const svc = list.find(s => s.slug === this.props.slug) || list[0];
       const related = list.filter(s => s.cat === svc.cat && s.slug !== svc.slug).slice(0, 3);
-      document.title = svc.title + ' | الدكتور أرون ساروهـا — ' + (svc.cat === 'spine' ? 'جراحة العمود الفقري' : 'جراحة المخ والأعصاب');
-      const md = document.querySelector('meta[name="description"]');
-      if (md) md.setAttribute('content', svc.lead);
+      // Title and description come from each page's own <head> (server-rendered, keyword-tuned).
       this._injectSchema(svc);
       this.setState({ svc, related });
     } catch (e) { console.error(e); }
@@ -960,6 +965,8 @@ class Component extends DCLogic {
       menuOpenStr: this.state.menuOpen ? 'true' : 'false',
       toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
       closeMenu: () => this.setState({ menuOpen: false }),
+      formTreatment: svc ? svc.slug : '',
+      formPage: '/' + (svc ? svc.slug : ''),
       onSubmit: (e) => { e.preventDefault(); alert('شكراً لك! تم استلام طلبك وسيتواصل معك فريق الدكتور أرون ساروهـا قريباً.'); },
     };
   }

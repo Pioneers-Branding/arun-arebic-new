@@ -1,0 +1,487 @@
+{
+  "saudi-arabia": {
+    "india_evisa": "unknown",
+    "visa_on_arrival": "no",
+    "visa_notes": "Official sources conflict. The Embassy of India in Riyadh says e-Visa (including e-Medical and e-Medical Attendant) was extended to Saudi nationals from 17 June 2019. It was suspended in April 2021 and restored on 9 March 2023, and All India Radio (Jan 2026) still mentions the e-visa for Saudi nationals. But the eligible-country list on indianvisaonline.gov.in, checked 19 Nov 2026, does NOT include Saudi Arabia. Check the portal before publishing. A regular Medical (MED) visa, plus a Medical Attendant visa for companions, can be applied for through the Embassy in Riyadh (Central/Eastern regions) or the Consulate General in Jeddah (Western/Northern/Southern regions). Both use outsourced VFS centres.",
+    "flights_to_delhi": {
+      "nonstop": [
+        { "airport": "RUH", "city": "Riyadh", "airlines": ["Saudia", "Air India", "IndiGo", "flynas", "Air India Express"], "approx_hours": 4.0, "confidence": "high" },
+        { "airport": "JED", "city": "Jeddah", "airlines": ["Saudia", "Air India", "IndiGo"], "approx_hours": 5.0, "confidence": "high" },
+        { "airport": "DMM", "city": "Dammam", "airlines": ["IndiGo", "Air India Express"], "approx_hours": 3.7, "confidence": "medium" }
+      ],
+      "via_hubs": ["Dubai", "Doha", "Abu Dhabi"],
+      "notes": "No nonstop from Medina or other Saudi cities. Connect via Riyadh/Jeddah or a Gulf hub. Gulf flights were suspended or reduced from 28 Feb 2026 during the regional conflict, and most were restored by mid-2026. Block times are approximate, for the Saudi-to-Delhi direction."
+    },
+    "indian_missions": { "embassy": "Riyadh", "consulates": ["Jeddah"], "notes": "The Riyadh Embassy also holds concurrent accreditation for Yemen." },
+    "currency_code": "SAR",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://www.eoiriyadh.gov.in/page/visa-services/",
+      "https://skift.com/2023/03/13/skift-india-daily-india-resumes-e-visa-services-for-saudi-nationals/",
+      "https://www.newsonair.gov.in/indian-embassy-hosts-mega-tourism-promotion-event-in-riyadh",
+      "https://en.wikipedia.org/wiki/Visa_policy_of_India",
+      "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport"
+    ]
+  },
+  "uae": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "yes",
+    "visa_notes": "UAE is on the official e-Visa list (e-Medical and e-Medical Attendant). An e-Medical application needs a letter from the Indian hospital and must be made at least 4 days before arrival. At most two e-Medical Attendant visas are granted per e-Medical visa. Visa on Arrival exists, but only for UAE nationals who have previously held an Indian e-Visa or regular/paper visa. It is available at designated airports, Delhi included.",
+    "flights_to_delhi": {
+      "nonstop": [
+        { "airport": "DXB", "city": "Dubai", "airlines": ["Emirates", "flydubai", "Air India", "IndiGo"], "approx_hours": 3.3, "confidence": "high" },
+        { "airport": "AUH", "city": "Abu Dhabi", "airlines": ["Etihad Airways", "Air India Express"], "approx_hours": 3.3, "confidence": "high", "notes": "Etihad is confirmed. The Air India Express AUH-DEL listing is marked 'citation needed' on Wikipedia." },
+        { "airport": "SHJ", "city": "Sharjah", "airlines": ["Air Arabia", "Air India Express"], "approx_hours": 3.3, "confidence": "high" }
+      ],
+      "via_hubs": [],
+      "notes": "No nonstop from Ras Al Khaimah or Fujairah. UAE flights were sharply reduced from 28 Feb 2026 during the regional conflict and restored in stages from March 2026."
+    },
+    "indian_missions": { "embassy": "Abu Dhabi", "consulates": ["Dubai"], "notes": "" },
+    "currency_code": "AED",
+    "utc_offset": "+4",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://en.wikipedia.org/wiki/Visa_policy_of_India",
+      "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "https://www.airlineratings.com/articles/latest-update-middle-east-airspace-restrictions-crisis-"
+    ]
+  },
+  "qatar": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "no",
+    "visa_notes": "Qatar is on the official e-Visa list. e-Visa for Qatari nationals was suspended in April 2021 and resumed on 16 Feb 2025 (Embassy of India, Doha). The usual e-Medical rules apply: hospital letter required, apply at least 4 days before arrival, at most two e-Medical Attendant visas per patient.",
+    "flights_to_delhi": {
+      "nonstop": [
+        { "airport": "DOH", "city": "Doha", "airlines": ["Qatar Airways", "Air India", "IndiGo"], "approx_hours": 3.7, "confidence": "high" }
+      ],
+      "via_hubs": [],
+      "notes": "Qatari airspace was heavily restricted in March 2026. Air India and Air India Express resumed Doha flights from 1 May 2026."
+    },
+    "indian_missions": { "embassy": "Doha", "consulates": [], "notes": "" },
+    "currency_code": "QAR",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://www.indianembassyqatar.gov.in/users/assets/pdf/whatsnew/Press_Release-eVisa_16_02_2025.pdf",
+      "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "https://www.travelandtourworld.com/news/article/air-india-air-india-express-and-srilankan-airlines-revive-qatar-travel-flights-resume-after-two-month-disruption-a-huge-win-for-gulf-aviation/"
+    ]
+  },
+  "kuwait": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "no",
+    "visa_notes": "Kuwait is on the official e-Visa list. India launched e-Visa for Kuwaiti nationals on 13 July 2025 (Embassy of India, Kuwait). The usual e-Medical and e-Medical Attendant rules apply.",
+    "flights_to_delhi": {
+      "nonstop": [
+        { "airport": "KWI", "city": "Kuwait City", "airlines": ["Kuwait Airways", "Jazeera Airways", "IndiGo", "Air India Express"], "approx_hours": 3.8, "confidence": "high" }
+      ],
+      "via_hubs": [],
+      "notes": "Kuwaiti airspace was closed to civil flights in early March 2026. Air India Express reported its Kuwait services restored by early July 2026."
+    },
+    "indian_missions": { "embassy": "Kuwait City", "consulates": [], "notes": "" },
+    "currency_code": "KWD",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://indembkwt.gov.in/pdf/evisa-13-07-2025.pdf",
+      "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "https://www.airlineratings.com/articles/latest-update-middle-east-airspace-restrictions-crisis-"
+    ]
+  },
+  "bahrain": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "no",
+    "visa_notes": "Bahrain is on the official e-Visa list. e-Visa for Bahraini nationals started 9 July 2025 (Embassy of India, Bahrain notice). The usual e-Medical and e-Medical Attendant rules apply.",
+    "flights_to_delhi": {
+      "nonstop": [
+        { "airport": "BAH", "city": "Manama (Bahrain)", "airlines": ["Gulf Air"], "approx_hours": 4.0, "confidence": "high", "notes": "Gulf Air resumed Delhi on 21 April 2026 after the regional disruption. Schedules show it daily through Oct 2026. Air India Express appears on some schedule aggregators for BAH-DEL, but this is unconfirmed (low confidence)." }
+      ],
+      "via_hubs": [],
+      "notes": "Bahraini airspace was closed to civil flights in early March 2026."
+    },
+    "indian_missions": { "embassy": "Manama", "consulates": [], "notes": "" },
+    "currency_code": "BHD",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://www.eoibahrain.gov.in/pdf/notice%20visa-10-07-2025.pdf",
+      "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "https://blog.wego.com/gulf-air-delhi-flights/",
+      "https://www.tradearabia.com/News/414106/Gulf-Air-to-reinstate-full-global-network-by-June-2026"
+    ]
+  },
+  "oman": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "no",
+    "visa_notes": "Oman has been on the official e-Visa list since 27 Nov 2014. The usual e-Medical and e-Medical Attendant rules apply.",
+    "flights_to_delhi": {
+      "nonstop": [
+        { "airport": "MCT", "city": "Muscat", "airlines": ["Oman Air"], "approx_hours": 3.0, "confidence": "high" }
+      ],
+      "via_hubs": [],
+      "notes": "No nonstop from Salalah to Delhi; connect via Muscat or a Gulf hub."
+    },
+    "indian_missions": { "embassy": "Muscat", "consulates": [], "notes": "" },
+    "currency_code": "OMR",
+    "utc_offset": "+4",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://en.wikipedia.org/wiki/Visa_policy_of_India",
+      "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport"
+    ]
+  },
+  "iraq": {
+    "india_evisa": "no",
+    "visa_on_arrival": "no",
+    "visa_notes": "Iraq is not on the e-Visa list. Patients apply for a regular Medical (MED) visa, and companions for a Medical Attendant visa, at the Embassy of India in Baghdad or the Consulate General in Erbil. Applicants need medical documents and an acceptance letter from a recognised Indian hospital.",
+    "flights_to_delhi": {
+      "nonstop": [
+        { "airport": "BGW", "city": "Baghdad", "airlines": ["Iraqi Airways"], "approx_hours": 4.2, "confidence": "medium", "notes": "Iraqi airspace closed in early March 2026. Iraqi Airways resumed Baghdad-Delhi on 12 April 2026; frequency not officially confirmed." },
+        { "airport": "BSR", "city": "Basra", "airlines": ["Iraqi Airways"], "approx_hours": 3.8, "confidence": "medium", "notes": "Weekly (Tuesdays), resumed 18 Aug 2026 after suspension in March 2026." },
+        { "airport": "KIK", "city": "Kirkuk", "airlines": ["Iraqi Airways"], "approx_hours": 4.3, "confidence": "low", "notes": "New weekly service announced from 18 Aug 2026 (Iraq Business News). Not yet in Delhi airport destination lists; unconfirmed." }
+      ],
+      "via_hubs": ["Dubai", "Doha", "Istanbul"],
+      "notes": "No nonstop from Erbil, Najaf or Sulaymaniyah; connect via Dubai, Doha or Istanbul."
+    },
+    "indian_missions": { "embassy": "Baghdad", "consulates": ["Erbil"], "notes": "The Erbil consulate opened in Aug 2016. India has announced plans for a consulate in Najaf, but it is not confirmed as operating. No Indian consulate in Basra was found." },
+    "currency_code": "IQD",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://www.eoibaghdad.gov.in/page/visa-services-for-iraqi-nationals/",
+      "https://www.mea.gov.in/Portal/ForeignRelation/India_Iraq_Bilateral_Brief.pdf",
+      "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "https://www.shafaq.com/en/society/Iraqi-Airways-resumes-international-flights-with-Baghdad-New-Delhi-route",
+      "https://www.iraq-businessnews.com/2026/08/13/iraqi-airways-resumes-basra-delhi-route-launches-kirkuk-delhi/"
+    ]
+  },
+  "yemen": {
+    "india_evisa": "no",
+    "visa_on_arrival": "no",
+    "visa_notes": "Yemen is not on the e-Visa list. Patients need a regular Medical (MED) visa, and companions a Medical Attendant visa. On 1 Oct 2025 India opened a representative/consular office in Aden to ease consular services, in particular visas for Yemeni patients. Hospital invitation letters are addressed to the visa officer of the Embassy of India, Sana'a.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Cairo", "Jeddah", "Riyadh", "Addis Ababa"],
+      "notes": "Main gateway is Aden (ADE). Yemenia serves Cairo, Jeddah, Riyadh, Amman, Addis Ababa, Kuwait and others, and FlyAden serves Cairo, Amman and Dammam. Each of these has onward nonstop flights to Delhi, except Amman, where the nonstop is unconfirmed. Wikipedia also lists Yemenia Aden-Mumbai, which would need a domestic connection to Delhi, but its cited source is a 2022 schedule (low confidence). Yemen's airports have faced repeated disruption, so check current schedules."
+    },
+    "indian_missions": { "embassy": "Sana'a (non-resident)", "consulates": ["Aden (representative office, opened 1 Oct 2025)"], "notes": "The Sana'a embassy moved to Djibouti in April 2015 because of the conflict. That camp office was later wound down. The Indian Ambassador to Yemen is now based in Riyadh with concurrent accreditation." },
+    "currency_code": "YER",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://www.eoiriyadh.gov.in/page/india-yemen-bilateral-brief/",
+      "https://www.mofa-ye.org/Pages/34415/",
+      "https://www.business-standard.com/article/pti-stories/indian-embassy-in-yemen-shifted-to-djibouti-115042000382_1.html",
+      "https://en.wikipedia.org/wiki/Aden_International_Airport"
+    ]
+  },
+  "jordan": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "no",
+    "visa_notes": "Jordan has been on the official e-Visa list since 27 Nov 2014. The usual e-Medical and e-Medical Attendant rules apply.",
+    "flights_to_delhi": {
+      "nonstop": [
+        { "airport": "AMM", "city": "Amman", "airlines": ["Royal Jordanian"], "approx_hours": 5.0, "confidence": "low", "notes": "Delhi airport destination lists include it, and one travel-news source says it resumed in 2026. Royal Jordanian previously dropped its planned Sept 2025 restart and then filed a tentative start of 15 Sep 2026 (4 weekly). No inaugural-flight confirmation found." }
+      ],
+      "via_hubs": ["Dubai", "Doha", "Abu Dhabi", "Cairo"],
+      "notes": "If the Royal Jordanian nonstop is not operating, connect via Gulf hubs or Cairo."
+    },
+    "indian_missions": { "embassy": "Amman", "consulates": [], "notes": "" },
+    "currency_code": "JOD",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "https://www.aeroroutes.com/eng/250908-rjns26del",
+      "https://www.aeroroutes.com/eng/250724-rj2h25del"
+    ]
+  },
+  "lebanon": {
+    "india_evisa": "no",
+    "visa_on_arrival": "no",
+    "visa_notes": "Lebanon is not on the e-Visa list. Patients need a regular Medical (MED) visa, and companions a Medical Attendant visa, from the Embassy of India in Beirut.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Dubai", "Doha", "Abu Dhabi", "Cairo"],
+      "notes": "Beirut (BEY) has service from Emirates, flydubai, Qatar Airways, Etihad, Air Arabia, Egyptair and Middle East Airlines. Kuwait, Istanbul and Riyadh/Jeddah connections also exist."
+    },
+    "indian_missions": { "embassy": "Beirut", "consulates": [], "notes": "" },
+    "currency_code": "LBP",
+    "utc_offset": "+2",
+    "dst": true,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://en.wikipedia.org/wiki/Beirut%E2%80%93Rafic_Hariri_International_Airport"
+    ]
+  },
+  "syria": {
+    "india_evisa": "no",
+    "visa_on_arrival": "no",
+    "visa_notes": "Syria is not on the e-Visa list. Patients need a regular Medical (MED) visa, and companions a Medical Attendant visa, from the Embassy of India in Damascus. In Aug 2026 Syria's Foreign Ministry and India's chargé d'affaires discussed easing visa issuance.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Dubai", "Sharjah", "Doha", "Abu Dhabi"],
+      "notes": "Damascus (DAM) is served by flydubai, Air Arabia, Qatar Airways, Etihad, Fly Cham and Syrian Airlines, among others. Other options include Jeddah/Riyadh (flyadeal, flynas), Kuwait and Istanbul."
+    },
+    "indian_missions": { "embassy": "Damascus", "consulates": [], "notes": "Operating; headed by a chargé d'affaires as of Aug 2026." },
+    "currency_code": "SYP",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://sana.sy/en/uncategorized/2337409/",
+      "https://en.wikipedia.org/wiki/Damascus_International_Airport",
+      "https://www.aa.com.tr/en/middle-east/syria-begins-official-rollout-of-new-currency/3788731"
+    ],
+    "currency_notes": "On 1 Jan 2026 the Syrian pound was redenominated (100 old = 1 new pound). The ISO code is still listed as SYP."
+  },
+  "palestine": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "no",
+    "visa_notes": "Palestine has been on the official e-Visa list since 27 Nov 2014. The usual e-Medical and e-Medical Attendant rules apply.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Amman", "Dubai", "Doha", "Cairo"],
+      "notes": "Palestine has no operating airport. West Bank residents usually travel by land to Amman (Queen Alia airport) and fly from there. The Amman-Delhi nonstop is unconfirmed, so connect via a Gulf hub. Travel from Gaza through Egypt is severely restricted."
+    },
+    "indian_missions": { "embassy": "Ramallah (Representative Office of India)", "consulates": [], "notes": "India is represented by a Representative Office in Ramallah, not an embassy." },
+    "currency_code": "ILS",
+    "utc_offset": "+2",
+    "dst": true,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://en.wikipedia.org/wiki/Visa_policy_of_India"
+    ],
+    "currency_notes": "Palestine has no national currency. The Israeli new shekel (ILS) is used, and the Jordanian dinar (JOD) and US dollar are also in common use."
+  },
+  "egypt": {
+    "india_evisa": "no",
+    "visa_on_arrival": "no",
+    "visa_notes": "Egypt is not on the e-Visa list. Patients need a regular Medical (MED) visa, and companions a Medical Attendant visa, from the Embassy of India in Cairo.",
+    "flights_to_delhi": {
+      "nonstop": [
+        { "airport": "CAI", "city": "Cairo", "airlines": ["Egyptair"], "approx_hours": 5.5, "confidence": "high" }
+      ],
+      "via_hubs": ["Dubai", "Doha", "Abu Dhabi"],
+      "notes": "Gulf hubs are the alternative for travellers from Alexandria and other cities."
+    },
+    "indian_missions": { "embassy": "Cairo", "consulates": [], "notes": "" },
+    "currency_code": "EGP",
+    "utc_offset": "+2",
+    "dst": true,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport"
+    ]
+  },
+  "sudan": {
+    "india_evisa": "no",
+    "visa_on_arrival": "no",
+    "visa_notes": "Sudan is not on the e-Visa list. Patients need a regular Medical (MED) visa, and companions a Medical Attendant visa, from the Embassy of India, now operating from Port Sudan. The embassy is reported to be issuing visas to Sudanese patients.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Doha", "Cairo", "Jeddah", "Addis Ababa"],
+      "notes": "Since the war began in 2023, Port Sudan (PZU) has been the main international gateway. It is served by Qatar Airways, Egyptair, Sudan Airways (Cairo, Jeddah, Riyadh), Ethiopian Airlines, SalamAir and Tarco (Muscat), and Turkish Airlines (Istanbul)."
+    },
+    "indian_missions": { "embassy": "Port Sudan (temporary; permanent seat Khartoum)", "consulates": [], "notes": "Relocated temporarily from Khartoum to Port Sudan in May 2023 because of the conflict." },
+    "currency_code": "SDG",
+    "utc_offset": "+2",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://www.theweek.in/news/world/2023/05/02/sudan-clashes-india-temporarily-relocates-embassy-from-capital-city-to-port-sudan.html",
+      "https://en.wikipedia.org/wiki/List_of_ambassadors_of_India_to_Sudan",
+      "https://en.wikipedia.org/wiki/Port_Sudan_New_International_Airport"
+    ]
+  },
+  "libya": {
+    "india_evisa": "no",
+    "visa_on_arrival": "no",
+    "visa_notes": "Libya is not on the e-Visa list. Patients need a regular Medical (MED) visa, and companions a Medical Attendant visa, from the Embassy of India in Tripoli.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Istanbul", "Cairo", "Dubai"],
+      "notes": "Tripoli is served by Mitiga (MJI); Tripoli International has been closed for years. Benghazi is served by Benina (BEN). Istanbul has the most connections (Turkish Airlines and Libyan carriers), with onward Turkish Airlines/IndiGo flights to Delhi. Cairo is served by Egyptair and Libyan carriers. Dubai is reached by flydubai from Benghazi and Fly Oya from Tripoli."
+    },
+    "indian_missions": { "embassy": "Tripoli", "consulates": [], "notes": "The embassy closed in April 2019 and Libya was handled from the Embassy in Tunis. It reopened in Tripoli in July 2024." },
+    "currency_code": "LYD",
+    "utc_offset": "+2",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://www.libyaherald.com/2024/07/indian-embassy-reopens-in-tripoli",
+      "https://en.wikipedia.org/wiki/Mitiga_International_Airport",
+      "https://en.wikipedia.org/wiki/Benina_International_Airport"
+    ]
+  },
+  "tunisia": {
+    "india_evisa": "no",
+    "visa_on_arrival": "no",
+    "visa_notes": "Tunisia is not on the e-Visa list. Patients need a regular Medical (MED) visa, and companions a Medical Attendant visa, from the Embassy of India in Tunis.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Doha", "Dubai", "Abu Dhabi", "Istanbul"],
+      "notes": "Tunis-Carthage (TUN) is served by Qatar Airways, Emirates, Etihad, Turkish Airlines, Tunisair (Istanbul, Cairo) and Egyptair (Cairo)."
+    },
+    "indian_missions": { "embassy": "Tunis", "consulates": [], "notes": "" },
+    "currency_code": "TND",
+    "utc_offset": "+1",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://en.wikipedia.org/wiki/Tunis%E2%80%93Carthage_International_Airport"
+    ]
+  },
+  "algeria": {
+    "india_evisa": "no",
+    "visa_on_arrival": "no",
+    "visa_notes": "Algeria is not on the e-Visa list. Patients need a regular Medical (MED) visa, and companions a Medical Attendant visa, from the Embassy of India in Algiers.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Doha", "Istanbul", "Dubai", "Cairo"],
+      "notes": "Air Algérie planned an Algiers-Delhi nonstop (3 weekly, A330-900neo) from 25 Oct 2026. It removed the filing in Sept 2026, and bookings never opened. Some sources, including Wikipedia, still list it; do not publish it as operating. Algiers (ALG) is also served by Qatar Airways, Turkish Airlines, Egyptair, Saudia/flynas (Jeddah) and Emirates. Wikipedia lists Emirates' Algiers route as ending 3 Feb 2027 (unverified)."
+    },
+    "indian_missions": { "embassy": "Algiers", "consulates": [], "notes": "" },
+    "currency_code": "DZD",
+    "utc_offset": "+1",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://www.aeroroutes.com/eng/260911-ahnw26del",
+      "https://www.algerie360.com/air-algerie-repousse-lancement-vol-direct-alger-delhi/",
+      "https://en.wikipedia.org/wiki/Houari_Boumediene_Airport"
+    ]
+  },
+  "morocco": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "no",
+    "visa_notes": "Morocco has been on the official e-Visa list since Jan 2024. The usual e-Medical and e-Medical Attendant rules apply.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Doha", "Dubai", "Abu Dhabi", "Jeddah"],
+      "notes": "Casablanca (CMN) is served by Qatar Airways, Emirates, Etihad, Saudia/flynas (Jeddah, Riyadh), Gulf Air (Bahrain), Kuwait Airways, Turkish Airlines and Egyptair. Royal Air Maroc does not fly to India."
+    },
+    "indian_missions": { "embassy": "Rabat", "consulates": [], "notes": "" },
+    "currency_code": "MAD",
+    "utc_offset": "+1",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://en.wikipedia.org/wiki/Visa_policy_of_India",
+      "https://en.wikipedia.org/wiki/Mohammed_V_International_Airport"
+    ],
+    "time_notes": "Morocco has been on UTC+1 year-round since 2018, but it temporarily switches to UTC+0 during Ramadan."
+  },
+  "mauritania": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "no",
+    "visa_notes": "Mauritania has been on the official e-Visa list since about July 2025. The usual e-Medical and e-Medical Attendant rules apply.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Istanbul"],
+      "notes": "From Nouakchott (NKC), Istanbul on Turkish Airlines is the only one-stop option to Delhi. Routes via Casablanca (Royal Air Maroc, Mauritania Airlines), Tunis (Tunisair) or Algiers (Air Algérie) need a second connection, for example in the Gulf or Cairo."
+    },
+    "indian_missions": { "embassy": "Nouakchott", "consulates": [], "notes": "Resident mission opened 21 June 2021. Before that, Mauritania was covered from Dakar and then Bamako." },
+    "currency_code": "MRU",
+    "utc_offset": "+0",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://en.wikipedia.org/wiki/Visa_policy_of_India",
+      "https://meacms.mea.gov.in/Portal/ForeignRelation/India-Mauritania-April-2026.pdf",
+      "https://en.wikipedia.org/wiki/Nouakchott%E2%80%93Oumtounsy_International_Airport"
+    ]
+  },
+  "somalia": {
+    "india_evisa": "no",
+    "visa_on_arrival": "no",
+    "visa_notes": "Somalia is not on the e-Visa list. Patients need a regular Medical (MED) visa, and companions a Medical Attendant visa. India has no resident mission in Somalia; the High Commission of India in Nairobi is concurrently accredited.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Addis Ababa", "Istanbul", "Muscat", "Cairo"],
+      "notes": "Mogadishu (MGQ) is served by Ethiopian Airlines (Addis Ababa), Turkish Airlines (Istanbul), SalamAir (Muscat), Egyptair (Cairo), Kenya Airways (Nairobi) and Somali carriers to Jeddah. Wikipedia lists flydubai's Dubai service as suspended."
+    },
+    "indian_missions": { "embassy": "Nairobi, Kenya (concurrently accredited; no resident mission in Mogadishu)", "consulates": [], "notes": "India's Mogadishu embassy closed in 1991. India and Somalia held their first Foreign Office Consultations in Mogadishu in Nov 2026, and a Mogadishu office has been under discussion, but none is confirmed open." },
+    "currency_code": "SOS",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://meacms.mea.gov.in/Portal/ForeignRelation/India-Somalia-April-2026.pdf",
+      "https://www.hcinairobi.gov.in/eoinrb_pages/MTcy",
+      "https://www.newkerala.com/news/a/india-somalia-hold-first-round-foreign-office-consultations-875.htm",
+      "https://en.wikipedia.org/wiki/Aden_Adde_International_Airport"
+    ]
+  },
+  "djibouti": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "no",
+    "visa_notes": "Djibouti has been on the official e-Visa list since 27 Nov 2014. The usual e-Medical and e-Medical Attendant rules apply.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Addis Ababa", "Dubai", "Istanbul", "Cairo"],
+      "notes": "Djibouti (JIB) is served by Ethiopian Airlines, flydubai, Turkish Airlines and Egyptair. flynas flies to Jeddah, which has nonstops to Delhi."
+    },
+    "indian_missions": { "embassy": "Djibouti", "consulates": [], "notes": "Resident embassy opened in 2019." },
+    "currency_code": "DJF",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://meacms.mea.gov.in/Portal/ForeignRelation/India_Djibouti_Bilateral_Brief.pdf",
+      "https://en.wikipedia.org/wiki/Djibouti%E2%80%93Ambouli_International_Airport"
+    ]
+  },
+  "comoros": {
+    "india_evisa": "yes",
+    "visa_on_arrival": "no",
+    "visa_notes": "Comoros has been on the official e-Visa list since 26 Feb 2016. The usual e-Medical and e-Medical Attendant rules apply.",
+    "flights_to_delhi": {
+      "nonstop": [],
+      "via_hubs": ["Addis Ababa"],
+      "notes": "From Moroni (HAH), Ethiopian Airlines via Addis Ababa is the practical one-stop route. Kenya Airways (Nairobi) and Air Tanzania/Precision Air (Dar es Salaam) need a further connection. Turkish Airlines' Moroni-Istanbul service is seasonal and stops in the Seychelles."
+    },
+    "indian_missions": { "embassy": "Antananarivo, Madagascar (concurrently accredited)", "consulates": ["Moroni (Honorary Consulate General)"], "notes": "India has no resident embassy in Comoros." },
+    "currency_code": "KMF",
+    "utc_offset": "+3",
+    "dst": false,
+    "health_office_delhi": null,
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://meacms.mea.gov.in/Portal/ForeignRelation/India-Comoros-April-2026.pdf",
+      "https://eoiantananarivo.gov.in/page/bilateral-relations-with-comoros",
+      "https://en.wikipedia.org/wiki/Prince_Said_Ibrahim_International_Airport"
+    ]
+  }
+}

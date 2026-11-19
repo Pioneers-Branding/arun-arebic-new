@@ -1,8 +1,24 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرض العمليات وقصص النجاح في الهند | د. أرون ساروهـا — جراحة المخ والأعصاب</title>
+<meta name="description" content="شاهد صور المركز الطبي المتطور وتجارب وقصص نجاح المرضى العرب والدوليين الذين تلقوا جراحات المخ والعمود الفقري في الهند مع الدكتور أرون ساروهـا بمستشفى ماكس.">
+<meta name="keywords" content="علاج المرضى العرب في الهند, عمليات المخ والأعصاب في الهند, قصص نجاح جراحة العمود الفقري في الهند, الدكتور أرون ساروهـا, مستشفى ماكس الهند">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/gallery">
+<link rel="alternate" hreflang="ar" href="https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/gallery">
+<meta property="og:title" content="معرض العمليات وقصص النجاح في الهند | د. أرون ساروهـا — جراحة المخ والأعصاب">
+<meta property="og:description" content="شاهد صور المركز الطبي المتطور وتجارب وقصص نجاح المرضى العرب والدوليين الذين تلقوا جراحات المخ والعمود الفقري في الهند مع الدكتور أرون ساروهـا بمستشفى ماكس.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/gallery">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="د. أرون ساروهـا — جراحة المخ والأعصاب والعمود الفقري">
+<meta property="og:image" content="https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/assets/og/dr-arun-saroha.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <script src="support.js"></script>
 
 <style>
@@ -43,10 +59,6 @@
 <helmet>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>معرض العمليات وقصص النجاح في الهند | د. أرون ساروهـا — جراحة المخ والأعصاب</title>
-<meta name="description" content="شاهد صور المركز الطبي المتطور وتجارب وقصص نجاح المرضى العرب والدوليين الذين تلقوا جراحات المخ والعمود الفقري في الهند مع الدكتور أرون ساروهـا بمستشفى ماكس.">
-<meta name="keywords" content="علاج المرضى العرب في الهند, عمليات المخ والأعصاب في الهند, قصص نجاح جراحة العمود الفقري في الهند, الدكتور أرون ساروهـا, مستشفى ماكس الهند">
-<link rel="canonical" href="https://drarunsaroha.example/services">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
@@ -172,6 +184,7 @@
         </div>
 
         <a href="gallery.php" style="white-space:nowrap;padding:8px 12px;border-radius:8px;font-family:Cairo;font-weight:700;font-size:14.5px;color:#dce8f6;" style-hover="background:rgba(255,255,255,.14);color:#fff;">معرض الصور</a>
+        <a href="/treatment-in-india" style="white-space:nowrap;padding:8px 12px;border-radius:8px;font-family:Cairo;font-weight:700;font-size:14.5px;color:#dce8f6;" style-hover="background:rgba(255,255,255,.14);color:#fff;">المرضى العرب</a>
       </nav>
 
       <div style="display:flex;align-items:center;gap:14px;flex-shrink:0;">
@@ -217,6 +230,7 @@
         </details>
 
         <a href="gallery.php" onClick="{{ closeMenu }}" style="padding:10px 14px;border-radius:10px;font-family:Cairo;font-weight:700;font-size:15px;color:#31435a;text-decoration:none;" style-hover="background:#eaf2fb;color:#0e4d8c;">معرض الصور</a>
+        <a href="/treatment-in-india" onClick="{{ closeMenu }}" style="padding:10px 14px;border-radius:10px;font-family:Cairo;font-weight:700;font-size:15px;color:#31435a;text-decoration:none;" style-hover="background:#eaf2fb;color:#0e4d8c;">المرضى العرب</a>
       </nav>
     </sc-if>
   </header>

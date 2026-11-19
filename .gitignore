@@ -1,3 +1,7 @@
 .vercel
 *.zip
 uploads/_removed_backup/
+
+# Lead CSV — contains patient personal data, never commit
+storage/*
+!storage/.htaccess

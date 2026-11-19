@@ -1,8 +1,25 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أفضل جراح مخ وأعصاب وعمود فقري في الهند | د. أرون ساروهـا - مستشفى ماكس</title>
+<meta name="description" content="الدكتور أرون ساروهـا أفضل جراح مخ وأعصاب وعمود فقري في الهند بمستشفى ماكس نيودلهي. خبرة 25+ عاماً و9000+ عملية ناجحة. رعاية فائقة ودعم متكامل للمرضى من كافة الدول العربية.">
+<meta name="keywords" content="أفضل جراح مخ وأعصاب في الهند, جراحة العمود الفقري في الهند, علاج الانزلاق الغضروفي في الهند, علاج أورام الدماغ في الهند, دكتور مخ واعصاب في الهند, مستشفى ماكس الهند, علاج في الهند للمرضى العرب, best neurosurgeon in india, spine surgery in india">
+<meta property="og:title" content="أفضل جراح مخ وأعصاب وعمود فقري في الهند | د. أرون ساروهـا - مستشفى ماكس">
+<meta property="og:description" content="الدكتور أرون ساروهـا أفضل جراح مخ وأعصاب وعمود فقري في الهند بمستشفى ماكس نيودلهي. خبرة 25+ عاماً و9000+ عملية ناجحة. رعاية فائقة ودعم متكامل للمرضى من كافة الدول العربية.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/">
+<link rel="alternate" hreflang="ar" href="https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/">
+<meta property="og:url" content="https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="د. أرون ساروهـا — جراحة المخ والأعصاب والعمود الفقري">
+<meta property="og:image" content="https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/assets/og/dr-arun-saroha.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Physician","name":"الدكتور أرون ساروهـا","alternateName":"Dr. Arun Saroha","medicalSpecialty":"Neurologic","description":"استشاري ومدير أول جراحة المخ والأعصاب والعمود الفقري في مستشفى ماكس — أكثر من 26 عاماً و9000+ عملية ناجحة.","@id":"https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/#physician","image":"https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/assets/og/dr-arun-saroha.jpg","telephone":"+91-78600-00705","email":"drarunsaroha@gmail.com","url":"https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/","sameAs":["https://spineandbrainindia.com/","https://www.facebook.com/spineandbrainindia","https://www.instagram.com/spineandbrainindia/","https://www.youtube.com/channel/UCbz9yM8ctTflvFKerm_klAg","https://in.linkedin.com/in/arunsaroha"],"address":[{"@type":"PostalAddress","streetAddress":"Sushant Lok 1, Sector 43","addressLocality":"Gurugram","postalCode":"122001","addressCountry":"IN"},{"@type":"PostalAddress","streetAddress":"Sector 10, Dwarka","addressLocality":"Delhi","postalCode":"110075","addressCountry":"IN"}]}</script>
 <script src="support.js"></script>
 <style>
   .dr-hero-desktop { display: flex; }
@@ -51,18 +68,10 @@
 <helmet>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أفضل جراح مخ وأعصاب وعمود فقري في الهند | د. أرون ساروهـا - مستشفى ماكس</title>
-<meta name="description" content="الدكتور أرون ساروهـا أفضل جراح مخ وأعصاب وعمود فقري في الهند بمستشفى ماكس نيودلهي. خبرة 25+ عاماً و9000+ عملية ناجحة. رعاية فائقة ودعم متكامل للمرضى من كافة الدول العربية.">
-<meta name="keywords" content="أفضل جراح مخ وأعصاب في الهند, جراحة العمود الفقري في الهند, علاج الانزلاق الغضروفي في الهند, علاج أورام الدماغ في الهند, دكتور مخ واعصاب في الهند, مستشفى ماكس الهند, علاج في الهند للمرضى العرب, best neurosurgeon in india, spine surgery in india">
-<meta property="og:title" content="أفضل جراح مخ وأعصاب وعمود فقري في الهند | د. أرون ساروهـا - مستشفى ماكس">
-<meta property="og:description" content="الدكتور أرون ساروهـا أفضل جراح مخ وأعصاب وعمود فقري في الهند بمستشفى ماكس نيودلهي. خبرة 25+ عاماً و9000+ عملية ناجحة. رعاية فائقة ودعم متكامل للمرضى من كافة الدول العربية.">
-<meta property="og:type" content="website">
-<link rel="canonical" href="https://drarunsaroha.example/ar">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <script src="image-slot.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Physician","name":"الدكتور أرون ساروهـا","alternateName":"Dr. Arun Saroha","medicalSpecialty":"Neurologic","description":"استشاري ومدير أول جراحة المخ والأعصاب والعمود الفقري في مستشفى ماكس — أكثر من 26 عاماً و9000+ عملية ناجحة.","image":"uploads/PHOTO-2026-09-14-10-26-100.jpg","telephone":"+91-78600-00705","email":"drarunsaroha@gmail.com","url":"https://spineandbrainindia.com/","sameAs":["https://www.facebook.com/spineandbrainindia","https://www.instagram.com/spineandbrainindia/","https://www.youtube.com/channel/UCbz9yM8ctTflvFKerm_klAg","https://in.linkedin.com/in/arunsaroha"],"address":[{"@type":"PostalAddress","streetAddress":"Sushant Lok 1, Sector 43","addressLocality":"Gurugram","postalCode":"122001","addressCountry":"IN"},{"@type":"PostalAddress","streetAddress":"Sector 10, Dwarka","addressLocality":"Delhi","postalCode":"110075","addressCountry":"IN"}]}</script>
 <style>
   *{box-sizing:border-box}
   body{margin:0}
@@ -186,6 +195,7 @@
         </div>
 
         <a href="gallery.php" style="white-space:nowrap;padding:8px 12px;border-radius:8px;font-family:Cairo;font-weight:700;font-size:14.5px;color:#dce8f6;" style-hover="background:rgba(255,255,255,.14);color:#fff;">معرض الصور</a>
+        <a href="/treatment-in-india" style="white-space:nowrap;padding:8px 12px;border-radius:8px;font-family:Cairo;font-weight:700;font-size:14.5px;color:#dce8f6;" style-hover="background:rgba(255,255,255,.14);color:#fff;">المرضى العرب</a>
       </nav>
 
       <div style="display:flex;align-items:center;gap:14px;flex-shrink:0;">
@@ -232,6 +242,7 @@
         </details>
 
         <a href="gallery.php" onClick="{{ closeMenu }}" style="padding:10px 14px;border-radius:10px;font-family:Cairo;font-weight:700;font-size:15px;color:#31435a;text-decoration:none;" style-hover="background:#eaf2fb;color:#0e4d8c;">معرض الصور</a>
+        <a href="/treatment-in-india" onClick="{{ closeMenu }}" style="padding:10px 14px;border-radius:10px;font-family:Cairo;font-weight:700;font-size:15px;color:#31435a;text-decoration:none;" style-hover="background:#eaf2fb;color:#0e4d8c;">المرضى العرب</a>
       </nav>
     </sc-if>
   </header>
@@ -240,7 +251,7 @@
 
   <!-- ============ HERO DESKTOP ============ -->
   <section class="dr-hero-desktop" style="position:relative;min-height:min(80vh,700px);align-items:center;overflow:hidden;background:#0c2340;">
-    <div style="position:absolute;inset:0;background:url('assets/hero-bg.png') left top/cover no-repeat;"></div>
+    <div style="position:absolute;inset:0;background:url('assets/hero-bg.webp') left top/cover no-repeat;"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(to right,transparent 32%,rgba(9,26,48,.4) 56%,rgba(8,23,44,.85) 100%);"></div>
     <div style="position:relative;max-width:1240px;margin:0 auto;width:100%;padding:56px 24px;display:flex;justify-content:flex-start;">
       <div style="max-width:560px;animation:drFade .7s ease both;text-shadow:0 1px 12px rgba(6,18,36,.4);">
@@ -271,7 +282,7 @@
 
   <!-- ============ HERO MOBILE ============ -->
   <section class="dr-hero-mobile" style="position:relative;min-height:90vh;align-items:center;overflow:hidden;background:#0c2340;padding-top:60px;">
-    <div style="position:absolute;inset:0;background:url('assets/hero-bg.png') left center/cover no-repeat;"></div>
+    <div style="position:absolute;inset:0;background:url('assets/hero-bg.webp') left center/cover no-repeat;"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(to top, rgba(8,23,44,.95) 10%, rgba(9,26,48,.6) 50%, rgba(8,23,44,.4) 100%);"></div>
     <div style="position:relative;width:100%;padding:40px 24px;display:flex;flex-direction:column;justify-content:flex-end;height:100%;">
       <div style="animation:drFade .7s ease both;text-shadow:0 1px 12px rgba(6,18,36,.4);">
@@ -650,40 +661,40 @@
         </div>
       </div>
 
-      <form onSubmit="{{ onSubmit }}" style="background:#fff;border-radius:24px;padding:36px;box-shadow:0 40px 80px -30px rgba(0,0,0,.55);">
+      <form action="/lead" method="post" style="background:#fff;border-radius:24px;padding:36px;box-shadow:0 40px 80px -30px rgba(0,0,0,.55);">
         <div style="margin-bottom:26px;padding-bottom:20px;border-bottom:1px solid #eef2f7;">
           <h3 style="font-family:Cairo;font-weight:900;font-size:22px;color:#0c2340;margin:0;">نموذج طلب الاستشارة</h3>
           <p style="font-size:13.5px;color:#5d6b7c;margin:6px 0 0;">الحقول المميّزة بعلامة <span style="color:#0e9e90;font-weight:800;">*</span> مطلوبة — يتواصل معك فريقنا خلال 24 ساعة.</p>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;">
           <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;"><span>الاسم الكامل <span style="color:#0e9e90;">*</span></span>
-            <input type="text" required="required" placeholder="الاسم الكامل" style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background:#f9fbfe;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
+            <input type="text" name="name" required="required" maxlength="120" placeholder="الاسم الكامل" style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background:#f9fbfe;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
           </label>
           <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;"><span>رقم الهاتف / واتساب <span style="color:#0e9e90;">*</span></span>
-            <input type="tel" required="required" dir="ltr" placeholder="+91 xxxxx xxxxx" style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background:#f9fbfe;text-align:right;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
+            <input type="tel" name="phone" required="required" maxlength="30" dir="ltr" placeholder="+964 / +966 / +971 ..." style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background:#f9fbfe;text-align:right;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
           </label>
           <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;">البريد الإلكتروني
-            <input type="email" dir="ltr" placeholder="email@example.com" style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background:#f9fbfe;text-align:right;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
+            <input type="email" name="email" dir="ltr" placeholder="email@example.com" style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background:#f9fbfe;text-align:right;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
           </label>
           <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;"><span>الدولة <span style="color:#0e9e90;">*</span></span>
-            <select required="required" style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background-color:#f9fbfe;appearance:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M6 9l6 6 6-6' stroke='%230e4d8c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:left 16px center;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background-color:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
-              <option value="">اختر دولتك</option><option>الإمارات</option><option>السعودية</option><option>قطر</option><option>عُمان</option><option>الكويت</option><option>البحرين</option><option>دولة أخرى</option>
+            <select name="country" required="required" style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background-color:#f9fbfe;appearance:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M6 9l6 6 6-6' stroke='%230e4d8c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:left 16px center;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background-color:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
+              <option value="">اختر دولتك</option><option value="saudi-arabia">السعودية</option><option value="uae">الإمارات</option><option value="qatar">قطر</option><option value="kuwait">الكويت</option><option value="bahrain">البحرين</option><option value="oman">عُمان</option><option value="yemen">اليمن</option><option value="iraq">العراق</option><option value="jordan">الأردن</option><option value="lebanon">لبنان</option><option value="syria">سوريا</option><option value="palestine">فلسطين</option><option value="egypt">مصر</option><option value="sudan">السودان</option><option value="somalia">الصومال</option><option value="djibouti">جيبوتي</option><option value="comoros">جزر القمر</option><option value="libya">ليبيا</option><option value="tunisia">تونس</option><option value="algeria">الجزائر</option><option value="morocco">المغرب</option><option value="mauritania">موريتانيا</option><option value="other">دولة أخرى</option>
             </select>
           </label>
         </div>
         <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;margin-top:18px;">نوع المشكلة / التخصص
-          <select style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background-color:#f9fbfe;appearance:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M6 9l6 6 6-6' stroke='%230e4d8c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:left 16px center;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background-color:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
-            <option>جراحة المخ والأعصاب</option><option>جراحة العمود الفقري</option><option>أورام الدماغ</option><option>الانزلاق الغضروفي</option><option>تضيّق القناة الشوكية</option><option>استشارة عامة</option>
+          <select name="treatment" style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background-color:#f9fbfe;appearance:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M6 9l6 6 6-6' stroke='%230e4d8c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:left 16px center;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background-color:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);">
+            <option value="">استشارة عامة</option><option value="brain-surgery-overview">جراحة المخ والأعصاب</option><option value="spine-surgery-overview">جراحة العمود الفقري</option><option value="brain-tumor-surgery">أورام الدماغ</option><option value="herniated-disc-treatment">الانزلاق الغضروفي</option><option value="spinal-stenosis-surgery">تضيّق القناة الشوكية</option>
           </select>
         </label>
         <label style="display:flex;flex-direction:column;gap:8px;font-family:Cairo;font-weight:700;font-size:14px;color:#0c2340;margin-top:18px;">الرسالة / وصف الحالة
-          <textarea rows="4" placeholder="اشرح حالتك والأعراض التي تعاني منها باختصار..." style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background:#f9fbfe;resize:vertical;line-height:1.7;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);"></textarea>
+          <textarea name="message" rows="4" maxlength="2000" placeholder="اشرح حالتك والأعراض التي تعاني منها باختصار..." style="width:100%;padding:14px 16px;border:1.5px solid #d8e4f0;border-radius:12px;font-family:Tajawal;font-size:15.5px;color:#22303f;background:#f9fbfe;resize:vertical;line-height:1.7;transition:border-color .18s,box-shadow .18s;" style-focus="border-color:#1466b8;outline:none;background:#fff;box-shadow:0 0 0 3px rgba(20,102,184,.12);"></textarea>
         </label>
-        <label style="display:flex;align-items:center;gap:12px;margin-top:18px;padding:16px 18px;border:1.5px dashed #b9cee2;border-radius:12px;background:#f4f8fd;font-family:Cairo;font-weight:700;font-size:14px;color:#4a5a6d;cursor:pointer;transition:border-color .18s,background .18s;" style-hover="border-color:#1466b8;background:#eef4fb;">
+        <input type="hidden" name="page" value="/">
+        <a href="https://wa.me/917860000705?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A5%D8%B1%D8%B3%D8%A7%D9%84%20%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D8%B9%D8%A9%20%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%AA%D9%87%D8%A7%20%D9%85%D8%B9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%A3%D8%B1%D9%88%D9%86%20%D8%B3%D8%A7%D8%B1%D9%88%D9%87%D9%80%D8%A7." style="display:flex;align-items:center;gap:12px;margin-top:18px;padding:16px 18px;border:1.5px dashed #b9cee2;border-radius:12px;background:#f4f8fd;font-family:Cairo;font-weight:700;font-size:14px;color:#4a5a6d;cursor:pointer;transition:border-color .18s,background .18s;" style-hover="border-color:#1466b8;background:#eef4fb;">
           <span style="width:40px;height:40px;border-radius:10px;background:#eaf2fb;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 16V4m0 0 4 4m-4-4L8 8M5 18v1a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1" stroke="#1466b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span style="flex:1;">رفع التقارير الطبية أو الأشعة <span style="font-weight:500;color:#8595a7;">(اختياري — PDF أو صور)</span></span>
-          <input type="file" multiple accept=".pdf,image/*" style="display:none;">
-        </label>
+          <span style="flex:1;">أرسل التقارير الطبية والأشعة عبر واتساب <span style="font-weight:500;color:#8595a7;">(PDF أو صور — قبل إرسال النموذج أو بعده)</span></span>
+        </a>
         <button type="submit" style="width:100%;margin-top:24px;display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,#1466b8,#0e4d8c);color:#fff;padding:17px;border:none;border-radius:14px;font-family:Cairo;font-weight:800;font-size:17px;cursor:pointer;box-shadow:0 16px 34px -12px rgba(20,102,184,.65);transition:filter .18s,transform .18s;" style-hover="filter:brightness(1.08);transform:translateY(-1px);" style-active="transform:translateY(0) scale(.99);">
           إرسال طلب الاستشارة
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 4 3 11l6 2 2 6 9-15Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
@@ -819,12 +830,12 @@ class Component extends DCLogic {
   ];
 
   treatments = [
-    { title: 'جراحة الانزلاق الغضروفي', desc: 'علاج جراحي دقيق لانزلاق الغضاريف لتخفيف الضغط على الأعصاب واستعادة الحركة.', img: '../assets/tx-disc.png', href: 'back-pain-treatment.php' },
-    { title: 'جراحة أورام الدماغ', desc: 'استئصال أورام الدماغ باستخدام تقنيات دقيقة تحافظ على الأنسجة السليمة.', img: '../assets/tx-braintumor.png', href: 'brain-tumor-surgery.php' },
-    { title: 'جراحة العمود الفقري', desc: 'إجراءات متقدمة لعلاج مشاكل الفقرات وتضيق القناة الشوكية وآلام الظهر المزمنة.', img: '../assets/tx-spine.png', href: 'spinal-stenosis-surgery.php' },
-    { title: 'جراحة قاعدة الجمجمة', desc: 'جراحات متخصصة ودقيقة للأورام والحالات المعقدة في منطقة قاعدة الجمجمة.', img: '../assets/tx-skullbase.png', href: 'skull-base-surgery.php' },
-    { title: 'جراحة الأعصاب المعقدة', desc: 'حلول جراحية للحالات العصبية المعقدة التي تتطلب خبرة ودقة عالية.', img: '../assets/tx-nerves.png', href: 'complex-nerve-surgery.php' },
-    { title: 'جراحات طفيفة التوغل', desc: 'تقنيات حديثة بشقوق صغيرة تقلل الألم وتسرّع فترة التعافي.', img: '../assets/tx-minimally.png', href: 'minimally-invasive-spine-surgery.php' },
+    { title: 'جراحة الانزلاق الغضروفي', desc: 'علاج جراحي دقيق لانزلاق الغضاريف لتخفيف الضغط على الأعصاب واستعادة الحركة.', img: '../assets/tx-disc.webp', href: 'back-pain-treatment.php' },
+    { title: 'جراحة أورام الدماغ', desc: 'استئصال أورام الدماغ باستخدام تقنيات دقيقة تحافظ على الأنسجة السليمة.', img: '../assets/tx-braintumor.webp', href: 'brain-tumor-surgery.php' },
+    { title: 'جراحة العمود الفقري', desc: 'إجراءات متقدمة لعلاج مشاكل الفقرات وتضيق القناة الشوكية وآلام الظهر المزمنة.', img: '../assets/tx-spine.webp', href: 'spinal-stenosis-surgery.php' },
+    { title: 'جراحة قاعدة الجمجمة', desc: 'جراحات متخصصة ودقيقة للأورام والحالات المعقدة في منطقة قاعدة الجمجمة.', img: '../assets/tx-skullbase.webp', href: 'skull-base-surgery.php' },
+    { title: 'جراحة الأعصاب المعقدة', desc: 'حلول جراحية للحالات العصبية المعقدة التي تتطلب خبرة ودقة عالية.', img: '../assets/tx-nerves.webp', href: 'complex-nerve-surgery.php' },
+    { title: 'جراحات طفيفة التوغل', desc: 'تقنيات حديثة بشقوق صغيرة تقلل الألم وتسرّع فترة التعافي.', img: '../assets/tx-minimally.webp', href: 'minimally-invasive-spine-surgery.php' },
   ];
 
   why = [
