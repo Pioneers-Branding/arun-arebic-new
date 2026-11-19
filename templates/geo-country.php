@@ -135,7 +135,8 @@ geo_hero([
 <?php if ($c['cities']): ?>
 <section class="sec sec--alt" aria-labelledby="cities-h">
   <div class="wrap">
-    <h2 id="cities-h">المرضى من مدن <?= e($c['name']) ?></h2>
+    <h2 id="cities-h">المرضى من مدن ومحافظات <?= e($c['name']) ?></h2>
+    <p class="lede">اختر منطقتك لمعرفة أقرب مطار، وطريق السفر إلى دلهي، ومكان تقديم التأشيرة.</p>
     <ul class="tiles">
       <?php foreach ($c['cities'] as $cs => $cy): ?>
         <li><a href="<?= e(url_city($c, $cy + ['slug' => $cs])) ?>">العلاج في الهند من <?= e($cy['name']) ?></a></li>

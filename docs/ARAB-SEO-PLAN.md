@@ -31,7 +31,7 @@ treatments), one PHP template per page type, real HTML on first byte. New pages 
 | Arab patients hub | `/treatment-in-india` | 1 |
 | Country hub | `/treatment-in-india/saudi-arabia` | 22 |
 | Treatment × country | `/treatment-in-india/saudi-arabia/brain-tumor-surgery` | 22 × 25 = 550 |
-| City / region | `/treatment-in-india/saudi-arabia/jeddah` | ~70 |
+| City / province / governorate / state | `/treatment-in-india/egypt/sharqia` | 150 |
 | Thank-you (noindex) | `/thank-you` | 1 |
 | Sitemap / robots | `/sitemap.xml`, `/robots.txt` | — |
 
@@ -48,6 +48,8 @@ the country × treatment page lacks. City pages are kept to cities with their ow
 | 1 | Iraq, Oman, Yemen, Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Sudan, Egypt | Launch |
 | 2 | Jordan, Syria, Somalia, Libya, Palestine, Lebanon | +4–6 weeks |
 | 3 | Algeria, Morocco, Tunisia, Mauritania, Djibouti, Comoros | +8–12 weeks |
+
+**Update 2026-11-19: at the clinic's request all three waves are open — all 723 pages are indexable and in the sitemap.** If Search Console shows many "Crawled – currently not indexed", set `GEO_INDEX_WAVES` back to `1`.
 
 All 22 country hubs are indexed from day one. Treatment × country pages for waves 2–3 are live
 (usable as ad landing pages) but `noindex, follow` until their wave opens — one setting in
@@ -146,6 +148,19 @@ Run these right after uploading; each line is a URL on the live domain → expec
       (then delete the test row)
 - [ ] Submit the home-page form → same result
 - [ ] Search Console: add the domain property, submit `/sitemap.xml`, inspect 3–4 new URLs
+
+### Round 2 (2026-11-19) — audit fixes + province pages
+- [x] Visual audit of every page type, desktop and 390 px: fixed form labels (required mark broke onto its own line),
+      treatment tiles (title and stay squeezed side by side), footer country list (one 22-row column),
+      sparse single-column journey steps, city hero cropping the doctor's head, cramped tables on phones
+- [x] Location pages rebuilt: travel-facts table, 6-step journey, treatment cards with stay durations,
+      pre-travel checklist, doctor profile, 7 FAQs (thinnest page 776 → 1,052 words; average 1,625)
+- [x] 65 province / governorate / emirate / state pages for the main markets (Saudi 14, UAE 8, Oman 11,
+      Iraq 19, Yemen 22, Egypt 27, Sudan 19 locations). Qatar, Kuwait, Bahrain skipped on purpose: one airport
+      and one embassy each, so governorate pages would be duplicates
+- [x] `docs/page-list.csv` (regenerate: `php tools/list-pages.php`) lists all 723 URLs
+- Note: province pages inside one country are 72–79 % alike (same gateway airport, visa route and embassy);
+  watch their indexing in Search Console and enrich the ones that get impressions
 
 ### Phase 3 — Server-render the existing pages
 - [ ] Render the 25 service pages, `services.php` and `index.php` through the new PHP layout so

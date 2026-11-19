@@ -46,8 +46,10 @@ define('CONTACT_EMAIL', 'drarunsaroha@gmail.com');
 // Treatment × country and city pages are indexable only for countries whose
 // `wave` is listed here. Country hubs are always indexable. Pages outside
 // these waves render normally (usable as ad landing pages) but carry
-// `noindex, follow` and stay out of the sitemap. Example: '1,2' opens wave 2.
-define('GEO_INDEX_WAVES', array_map('intval', array_filter(explode(',', geo_env('GEO_INDEX_WAVES', '1')))));
+// `noindex, follow` and stay out of the sitemap. All three waves were opened
+// on 2026-11-19 at the clinic's request; set '1' to fall back to wave 1 only
+// if Search Console shows many pages "Crawled – currently not indexed".
+define('GEO_INDEX_WAVES', array_map('intval', array_filter(explode(',', geo_env('GEO_INDEX_WAVES', '1,2,3')))));
 
 // Date shown as "last reviewed" and used as sitemap lastmod for generated pages.
 // Update it whenever the medical or travel data is reviewed.

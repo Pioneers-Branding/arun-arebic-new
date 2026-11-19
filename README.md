@@ -2,8 +2,8 @@
 
 ## Arab-patient pages (`/treatment-in-india/...`)
 
-658 server-rendered pages for patients from the 22 Arab countries — country hubs, treatment ×
-country pages and city pages. Unlike the canvas pages below, these are plain PHP: the full content,
+723 server-rendered pages for patients from the 22 Arab countries — 22 country hubs, 550 treatment ×
+country pages and 150 city / province pages. Unlike the canvas pages below, these are plain PHP: the full content,
 meta tags and JSON-LD are in the first HTML response. Strategy and status: `docs/ARAB-SEO-PLAN.md`.
 
 ```bash
@@ -29,7 +29,9 @@ git-ignored). Add a second channel so the team is notified instantly: `LEAD_WEBH
 (CRM / Google Sheets / Pabbly) or `LEAD_MAIL_ENABLED` + `LEAD_MAIL_TO` in `includes/geo-config.php`.
 If no channel succeeds, the lead is written to the PHP error log as `[LEAD-UNDELIVERED]`.
 
-To index the next wave of countries set `GEO_INDEX_WAVES` to `'1,2'`.
+**The pages are not files.** `geo.php` builds each one on request from `data/*.php` with the templates in
+`templates/`, so you will not find an `iraq.php` in this folder. The full list of URLs is in
+`docs/page-list.csv` (`php tools/list-pages.php` regenerates it). All waves are indexed (`GEO_INDEX_WAVES` = `'1,2,3'`).
 
 ---
 

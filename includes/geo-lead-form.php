@@ -35,15 +35,15 @@ function geo_lead_section(?array $c = null, ?array $t = null, ?array $city = nul
         <div class="alert" role="alert">تعذّر إرسال الطلب. تأكد من كتابة الاسم ورقم الهاتف، أو راسلنا مباشرة عبر واتساب.</div>
       <?php endif; ?>
       <div class="form__row">
-        <label class="field">الاسم الكامل <em>*</em>
+        <label class="field"><span>الاسم الكامل <em>*</em></span>
           <input type="text" name="name" required maxlength="120" autocomplete="name">
         </label>
-        <label class="field">الهاتف / واتساب <em>*</em>
+        <label class="field"><span>الهاتف / واتساب <em>*</em></span>
           <input type="tel" name="phone" required maxlength="30" dir="ltr" autocomplete="tel" placeholder="<?= e($c['dial'] ?? '+') ?> ..." value="<?= e($c['dial'] ?? '') ?>">
         </label>
       </div>
       <div class="form__row">
-        <label class="field">الدولة <em>*</em>
+        <label class="field"><span>الدولة <em>*</em></span>
           <select name="country" required>
             <option value="">اختر الدولة</option>
             <?php foreach (geo_countries() as $slug => $cc): ?>

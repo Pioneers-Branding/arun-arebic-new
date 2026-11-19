@@ -190,7 +190,7 @@ geo_hero([
       <h3>فارق التوقيت</h3>
       <p><?= e(geo_time_sentence($c)) ?></p>
       <?php if ($c['cities']): ?>
-        <h3>نخدم المرضى من كل مدن <?= e($c['name']) ?></h3>
+        <h3>نخدم المرضى من كل مدن ومحافظات <?= e($c['name']) ?></h3>
         <p>
           <?php $links = []; foreach ($c['cities'] as $cs => $cy) { $links[] = '<a href="' . e(url_city($c, $cy + ['slug' => $cs])) . '">' . e($cy['name']) . '</a>'; } echo implode('، ', $links); ?>
         </p>
