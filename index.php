@@ -21,6 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Physician","name":"الدكتور أرون ساروهـا","alternateName":"Dr. Arun Saroha","medicalSpecialty":"Neurologic","description":"استشاري ومدير أول جراحة المخ والأعصاب والعمود الفقري في مستشفى ماكس — أكثر من 26 عاماً و9000+ عملية ناجحة.","@id":"https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/#physician","image":"https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/assets/og/dr-arun-saroha.jpg","telephone":"+91-78600-00705","email":"drarunsaroha@gmail.com","url":"https://xn------8yereac8dsaecth9swb6bxagcgf7a.com/","sameAs":["https://spineandbrainindia.com/","https://www.facebook.com/spineandbrainindia","https://www.instagram.com/spineandbrainindia/","https://www.youtube.com/channel/UCbz9yM8ctTflvFKerm_klAg","https://in.linkedin.com/in/arunsaroha"],"address":[{"@type":"PostalAddress","streetAddress":"Sushant Lok 1, Sector 43","addressLocality":"Gurugram","postalCode":"122001","addressCountry":"IN"},{"@type":"PostalAddress","streetAddress":"Sector 10, Dwarka","addressLocality":"Delhi","postalCode":"110075","addressCountry":"IN"}]}</script>
 <script src="support.js"></script>
+<script src="video-popup.js" defer></script>
 <style>
   .dr-hero-desktop { display: flex; }
   .dr-hero-mobile { display: none; }

@@ -20,6 +20,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script src="support.js"></script>
+<script src="video-popup.js" defer></script>
 
 <style>
   /* Global Mobile Spacing Fixes */
