@@ -1,7 +1,7 @@
 <?php
 /**
- * Country hub: /treatment-in-india/{country}
- * Expects $c from geo.php. Always indexable.
+ * Country hub: /treatment-in-india-{country}
+ * Expects $c from tools/build-pages.php. Always indexable.
  */
 
 $path = url_country($c);
@@ -48,7 +48,7 @@ geo_head([
     'description' => $desc,
     'path' => $path,
     'nav' => 'geo',
-    'preload' => '/assets/hero-home.webp',
+    'preload' => $heroImg = geo_pick('country/' . $c['slug'] . '|img', array_merge(['/assets/hero-home.webp'], geo_hero_pool())),
     'schema' => schema_graph([$page, schema_physician(), schema_breadcrumbs($crumbs), schema_faq($faqs)]),
 ]);
 geo_body_data($c);
@@ -61,11 +61,13 @@ $facts = [
 ];
 
 geo_hero([
+    'variant' => geo_pick('country/' . $c['slug'] . '|hero', ['overlay', 'split']),
+    'alt' => 'العلاج في الهند للمرضى من ' . $c['name'] . ' — الدكتور أرون ساروهـا',
     'crumbs' => [['الرئيسية', '/'], ['المرضى العرب', url_hub()], [$c['name'], null]],
     'tag' => 'دليل المرضى من ' . $c['full'],
     'h1' => 'العلاج في الهند للمرضى من ' . $c['name'],
     'lead' => 'جراحة المخ والأعصاب والعمود الفقري مع الدكتور أرون ساروهـا في ' . HOSPITAL_NAME . '، نيودلهي — من مراجعة التقارير في ' . $c['name'] . ' حتى المتابعة بعد العودة.',
-    'bg' => '/assets/hero-home.webp',
+    'bg' => $heroImg,
     'wa' => $wa,
     'facts' => $facts,
 ]);

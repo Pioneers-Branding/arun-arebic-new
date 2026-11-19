@@ -29,9 +29,9 @@ treatments), one PHP template per page type, real HTML on first byte. New pages 
 | Page type | URL | Count |
 |-----------|-----|-------|
 | Arab patients hub | `/treatment-in-india` | 1 |
-| Country hub | `/treatment-in-india/saudi-arabia` | 22 |
-| Treatment × country | `/treatment-in-india/saudi-arabia/brain-tumor-surgery` | 22 × 25 = 550 |
-| City / province / governorate / state | `/treatment-in-india/egypt/sharqia` | 150 |
+| Country hub | `/treatment-in-india-saudi-arabia` | 22 |
+| Treatment × country | `/brain-tumor-surgery-saudi-arabia` | 22 × 25 = 550 |
+| City / province / governorate / state | `/treatment-in-india-egypt-sharqia` | 150 |
 | Thank-you (noindex) | `/thank-you` | 1 |
 | Sitemap / robots | `/sitemap.xml`, `/robots.txt` | — |
 
@@ -139,10 +139,10 @@ limit of a template matrix — see Phase 4 "enrich winners".
 
 ### Post-deploy checks (live host)
 Run these right after uploading; each line is a URL on the live domain → expected result.
-- [ ] `/treatment-in-india`, `/treatment-in-india/iraq`, `/treatment-in-india/iraq/herniated-disc-treatment` → 200
-- [ ] `/treatment-in-india/IRAQ` and `/treatment-in-india/iraq/` → 301 to the clean URL
-- [ ] `/treatment-in-india/nowhere` → 404
-- [ ] `/sitemap.xml` → XML with 356 URLs; `/robots.txt` → ends with the Sitemap line
+- [ ] `/treatment-in-india`, `/treatment-in-india-iraq`, `/treatment-in-india-iraq-basra`, `/herniated-disc-treatment-iraq` → 200
+- [ ] `/herniated-disc-treatment-iraq.php` → 301 to the extensionless URL
+- [ ] `/treatment-in-india-nowhere` → 404
+- [ ] `/sitemap.xml` → XML with 751 URLs; `/robots.txt` → ends with the Sitemap line
 - [ ] `/storage/leads.csv`, `/data/countries.php`, `/includes/geo-config.php` → 403 (blocked)
 - [ ] Submit one test lead from a country page → lands on `/thank-you`, row appears in `storage/leads.csv`
       (then delete the test row)
@@ -161,6 +161,20 @@ Run these right after uploading; each line is a URL on the live domain → expec
 - [x] `docs/page-list.csv` (regenerate: `php tools/list-pages.php`) lists all 723 URLs
 - Note: province pages inside one country are 72–79 % alike (same gateway airport, visa route and embassy);
   watch their indexing in Search Console and enrich the ones that get impressions
+
+### Round 3 (2026-11-19) — complete static page per file, anti-doorway variation
+- [x] Every page is a complete, self-contained HTML file in the project root (e.g. `brain-tumor-surgery-iraq.php`
+      → `/brain-tumor-surgery-iraq`); nothing is rendered from other files at runtime. `data/` + `templates/` are the
+      build source: `php tools/build-pages.php` regenerates all pages and never touches hand-written files
+- [x] Pages differ by real content, not word spinning: return-journey advice per treatment family (brain surgery,
+      spinal implants, nerve repair, minor procedures) × the country's flight situation (short direct, long direct,
+      connecting); visa-extension note for long treatments; companion advice for children / older patients;
+      route type for each location (own direct flight, connection, road to another city's airport)
+- [x] Page-keyed (stable) presentation choices on top: two hero layouts (345 split / 378 overlay), rotated hero
+      images, 4 section orders, heading variants, FAQ questions drawn from a pool of 11, and 6 featured treatments
+      chosen per location
+- [x] Similarity (5-word shingles, link grids excluded), before → after: same treatment in two countries
+      59–68 % → 53–57 %; two treatments in one country 59 % → 49 %; provinces in one country 72–79 % → 42–54 %
 
 ### Phase 3 — Server-render the existing pages
 - [ ] Render the 25 service pages, `services.php` and `index.php` through the new PHP layout so

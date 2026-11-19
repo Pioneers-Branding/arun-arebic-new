@@ -11,10 +11,9 @@ $root = dirname(__DIR__);
 $uri = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 $file = ltrim(rawurldecode($uri), '/');
 
-// Generated files and the Arab-patient section
+// Generated sitemap and robots
 if ($file === 'sitemap.xml') { require $root . '/sitemap.php'; exit; }
 if ($file === 'robots.txt') { require $root . '/robots.php'; exit; }
-if (preg_match('#^treatment-in-india(/|$)#i', $file)) { require $root . '/geo.php'; exit; }
 
 // Internal folders are never served
 if (preg_match('#^(includes|data|templates|tools|storage|api|docs)(/|$)#i', $file) || str_contains($file, '..')) {

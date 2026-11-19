@@ -30,6 +30,69 @@ function abs_url(string $path): string
     return geo_origin() . $path;
 }
 
+/* ===================================================== page variation */
+// Deterministic choices keyed by the page (same page → same result on every
+// build), so neighbouring pages differ in order, emphasis and examples while
+// each page stays stable over time.
+
+function geo_hash(string $key): int
+{
+    return (int) sprintf('%u', crc32($key));
+}
+
+function geo_pick(string $key, array $options)
+{
+    $options = array_values($options);
+    return $options[geo_hash($key) % count($options)];
+}
+
+/** $n items of $list in a page-specific order; items in $keep always included first. */
+function geo_subset(string $key, array $list, int $n, array $keep = []): array
+{
+    $rest = array_values(array_diff($list, $keep));
+    usort($rest, fn($a, $b) => geo_hash($key . '|' . $a) <=> geo_hash($key . '|' . $b));
+    return array_slice(array_merge($keep, $rest), 0, $n);
+}
+
+/** Hero images available for rotation (one per treatment, WebP). */
+function geo_hero_pool(): array
+{
+    $out = [];
+    foreach (geo_treatments() as $t) {
+        $out[$t['hero']] = true;
+    }
+    return array_keys($out);
+}
+
+/** Treatment family — drives travel-home advice. */
+function geo_treatment_family(string $slug): string
+{
+    $map = [
+        'cranial' => ['brain-tumor-surgery', 'brain-aneurysm-treatment', 'skull-base-surgery', 'microvascular-decompression',
+                      'hydrocephalus-treatment', 'head-injury', 'stroke-management', 'brain-surgery-overview'],
+        'implant' => ['spinal-fusion-surgery', 'scoliosis-treatment', 'cervical-spine-surgery', 'disc-replacement-surgery',
+                      'atlantoaxial-dislocation', 'spinal-stenosis-surgery', 'degenerative-disc-disease', 'spinal-tuberculosis',
+                      'spine-surgery-overview', 'minimally-invasive-spine-surgery'],
+        'nerve'   => ['brachial-plexus-surgery', 'nerve-grafting-surgery', 'complex-nerve-surgery'],
+    ];
+    foreach ($map as $family => $slugs) {
+        if (in_array($slug, $slugs, true)) {
+            return $family;
+        }
+    }
+    return 'light'; // endoscopic, herniated disc, back pain, headache
+}
+
+/** short | long | connecting — the country's best route to Delhi. */
+function geo_flight_class(array $c): string
+{
+    $ns = geo_nonstop($c);
+    if (!$ns) {
+        return 'connecting';
+    }
+    return min(array_map(fn($r) => (float) $r['hours'], $ns)) <= 4 ? 'short' : 'long';
+}
+
 /** Keyword-first title; the brand suffix is dropped when the whole would be truncated in results. */
 function geo_title(string $main, string $brand = ' | د. أرون ساروهـا', int $max = 68): string
 {
@@ -132,10 +195,16 @@ const GEO_REGIONS = [
 
 /* ================================================================ urls */
 
+// Flat root URLs, one PHP file per page in the project root (same pattern as
+// the service pages). Files are written by tools/build-pages.php.
+//   /treatment-in-india                         hub
+//   /treatment-in-india-{country}               country
+//   /treatment-in-india-{country}-{location}    city / province
+//   /{treatment}-{country}                      treatment × country
 function url_hub(): string { return GEO_BASE; }
-function url_country(array $c): string { return GEO_BASE . '/' . $c['slug']; }
-function url_ct(array $c, array $t): string { return GEO_BASE . '/' . $c['slug'] . '/' . $t['slug']; }
-function url_city(array $c, array $city): string { return GEO_BASE . '/' . $c['slug'] . '/' . $city['slug']; }
+function url_country(array $c): string { return GEO_BASE . '-' . $c['slug']; }
+function url_ct(array $c, array $t): string { return '/' . $t['slug'] . '-' . $c['slug']; }
+function url_city(array $c, array $city): string { return GEO_BASE . '-' . $c['slug'] . '-' . $city['slug']; }
 function url_service(string $slug): string { return '/' . $slug; }
 
 /* ============================================================ indexing */

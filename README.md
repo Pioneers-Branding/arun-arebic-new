@@ -1,13 +1,14 @@
 # Dr. Arun Saroha — PHP site
 
-## Arab-patient pages (`/treatment-in-india/...`)
+## Arab-patient pages (`/treatment-in-india...`)
 
 723 server-rendered pages for patients from the 22 Arab countries — 22 country hubs, 550 treatment ×
 country pages and 150 city / province pages. Unlike the canvas pages below, these are plain PHP: the full content,
 meta tags and JSON-LD are in the first HTML response. Strategy and status: `docs/ARAB-SEO-PLAN.md`.
 
 ```bash
-php -S localhost:8000 tools/dev-router.php   # behaves like Vercel (static first, then api/index.php)
+SITE_URL=http://localhost:8000 php tools/build-pages.php   # build pages with local links
+php -S localhost:8000 tools/dev-router.php                 # preview; rebuild without SITE_URL before deploying
 ```
 
 | What | Where |
@@ -17,7 +18,7 @@ php -S localhost:8000 tools/dev-router.php   # behaves like Vercel (static first
 | Visa route, flights, Indian missions (researched, re-check every 6 months) | `data/country-facts.php` |
 | Hospital stay, time in India, fit-to-fly, documents, cost factors | `data/treatment-travel.php` — **needs Dr. Saroha's review** |
 | Treatment copy | `services-data.js` → run `node tools/export-services.mjs` to refresh `data/services.json` |
-| Page templates | `templates/geo-*.php`, shared parts in `includes/geo-layout.php` |
+| Page templates (build source) | `templates/geo-*.php`, shared parts in `includes/geo-layout.php` |
 | Lead form handler | `lead.php` → `/thank-you` |
 
 **Live domain:** `https://xn------8yereac8dsaecth9swb6bxagcgf7a.com` (البروفيسور-د-أرون-ساروها.com),
@@ -29,9 +30,14 @@ git-ignored). Add a second channel so the team is notified instantly: `LEAD_WEBH
 (CRM / Google Sheets / Pabbly) or `LEAD_MAIL_ENABLED` + `LEAD_MAIL_TO` in `includes/geo-config.php`.
 If no channel succeeds, the lead is written to the PHP error log as `[LEAD-UNDELIVERED]`.
 
-**The pages are not files.** `geo.php` builds each one on request from `data/*.php` with the templates in
-`templates/`, so you will not find an `iraq.php` in this folder. The full list of URLs is in
-`docs/page-list.csv` (`php tools/list-pages.php` regenerates it). All waves are indexed (`GEO_INDEX_WAVES` = `'1,2,3'`).
+**One complete, self-contained page per file in the root**, like the service pages:
+`brain-tumor-surgery-iraq.php` → `/brain-tumor-surgery-iraq`, `treatment-in-india-iraq.php` → `/treatment-in-india-iraq`,
+`treatment-in-india-iraq-basra.php` → `/treatment-in-india-iraq-basra`. Each file holds the full HTML (head,
+content, structured data, form, footer) and loads nothing from `data/`, `includes/` or `templates/` at runtime —
+only the stylesheet, images and fonts. Those folders are the **source**: edit them, then run
+`php tools/build-pages.php` to regenerate all pages (it never touches files it did not generate).
+Full URL list: `docs/page-list.csv` (`php tools/list-pages.php`).
+All waves are indexed (`GEO_INDEX_WAVES` = `'1,2,3'`).
 
 ---
 

@@ -45,7 +45,7 @@ function geo_head(array $m): void
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/geo.css?v=3">
+<link rel="stylesheet" href="/css/geo.css?v=4">
 <?php if (!empty($m['preload'])): ?>
 <link rel="preload" as="image" href="<?= e($m['preload']) ?>" fetchpriority="high">
 <?php endif; ?>
@@ -236,34 +236,58 @@ function geo_doctor_strip(): void
 
 /**
  * @param array $h crumbs, tag, h1, lead, bg (image path), facts ([label, value] list),
- *                 wa (WhatsApp URL)
+ *                 wa (WhatsApp URL), variant ('overlay' | 'split'), alt (image alt for split)
  */
 function geo_hero(array $h): void
 {
-    ?>
+    $split = ($h['variant'] ?? 'overlay') === 'split';
+    $text = static function () use ($h): void {
+        geo_crumbs($h['crumbs']);
+        if (!empty($h['tag'])) {
+            echo '<span class="hero__tag">' . e($h['tag']) . '</span>';
+        }
+        echo '<h1>' . e($h['h1']) . '</h1><p class="hero__lead">' . e($h['lead']) . '</p>';
+        echo '<div class="hero__ctas"><a class="btn btn--wa" href="' . e($h['wa']) . '" data-track="whatsapp">' . ICON_WA . ' ' . e($h['cta_wa'] ?? 'استشارة عبر واتساب') . '</a>'
+            . '<a class="btn btn--ghost" href="#lead-form" data-track="form_jump">' . e($h['cta_form'] ?? 'أرسل تقاريرك للمراجعة') . '</a></div>';
+    };
+    $facts = static function () use ($h): void {
+        if (empty($h['facts'])) {
+            return;
+        }
+        echo '<ul class="facts">';
+        foreach ($h['facts'] as [$label, $value]) {
+            echo '<li><b>' . e($label) . '</b><span>' . e($value) . '</span></li>';
+        }
+        echo '</ul>';
+    };
+    if ($split): ?>
+<section class="hero hero--split">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div><?php $text(); ?></div>
+      <figure class="hero__figure"><img src="<?= e($h['bg']) ?>" alt="<?= e($h['alt'] ?? '') ?>" width="1800" height="663" fetchpriority="high"></figure>
+    </div>
+    <?php $facts(); ?>
+  </div>
+</section>
+<?php else: ?>
 <section class="hero">
   <?php if (!empty($h['bg'])): ?>
     <div class="hero__bg"><img src="<?= e($h['bg']) ?>" alt="" width="1800" height="663" fetchpriority="high"></div>
   <?php endif; ?>
   <div class="wrap">
-    <?php geo_crumbs($h['crumbs']); ?>
-    <?php if (!empty($h['tag'])): ?><span class="hero__tag"><?= e($h['tag']) ?></span><?php endif; ?>
-    <h1><?= e($h['h1']) ?></h1>
-    <p class="hero__lead"><?= e($h['lead']) ?></p>
-    <div class="hero__ctas">
-      <a class="btn btn--wa" href="<?= e($h['wa']) ?>" data-track="whatsapp"><?= ICON_WA ?> استشارة عبر واتساب</a>
-      <a class="btn btn--ghost" href="#lead-form" data-track="form_jump">أرسل تقاريرك للمراجعة</a>
-    </div>
-    <?php if (!empty($h['facts'])): ?>
-      <ul class="facts">
-        <?php foreach ($h['facts'] as [$label, $value]): ?>
-          <li><b><?= e($label) ?></b><span><?= e($value) ?></span></li>
-        <?php endforeach; ?>
-      </ul>
-    <?php endif; ?>
+    <?php $text(); $facts(); ?>
   </div>
 </section>
-<?php
+<?php endif;
+}
+
+/** Wraps a section body with alternating background by its position on the page. */
+function geo_section(int $i, string $id, callable $body): void
+{
+    echo '<section class="sec' . ($i % 2 ? ' sec--alt' : '') . '"' . ($id ? ' aria-labelledby="' . e($id) . '"' : '') . '>';
+    $body();
+    echo '</section>';
 }
 
 /** Treatment links for a country, grouped spine / brain. */

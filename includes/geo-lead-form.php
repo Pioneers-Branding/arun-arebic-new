@@ -9,7 +9,6 @@ require_once __DIR__ . '/geo-layout.php';
 function geo_lead_section(?array $c = null, ?array $t = null, ?array $city = null): void
 {
     $heading = $t ? 'احجز استشارتك حول ' . $t['name'] : 'احجز استشارتك مع الدكتور أرون ساروهـا';
-    $error = isset($_GET['lead_error']);
     $page = strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
     ?>
 <section class="sec lead" id="lead-form" aria-labelledby="lead-h">
@@ -31,9 +30,8 @@ function geo_lead_section(?array $c = null, ?array $t = null, ?array $city = nul
     </div>
 
     <form class="form" method="post" action="/lead" data-lead>
-      <?php if ($error): ?>
-        <div class="alert" role="alert">تعذّر إرسال الطلب. تأكد من كتابة الاسم ورقم الهاتف، أو راسلنا مباشرة عبر واتساب.</div>
-      <?php endif; ?>
+      <div class="alert" role="alert" id="lead-error" hidden>تعذّر إرسال الطلب. تأكد من كتابة الاسم ورقم الهاتف، أو راسلنا مباشرة عبر واتساب.</div>
+      <script>if (/[?&]lead_error=/.test(location.search)) document.getElementById('lead-error').hidden = false;</script>
       <div class="form__row">
         <label class="field"><span>الاسم الكامل <em>*</em></span>
           <input type="text" name="name" required maxlength="120" autocomplete="name">

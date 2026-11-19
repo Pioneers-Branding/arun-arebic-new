@@ -1,7 +1,7 @@
 <?php
 /**
  * Settings for the server-rendered Arab-patient pages
- * (/treatment-in-india/...), the lead handler, sitemap and robots.
+ * (/treatment-in-india*), the lead handler, sitemap and robots.
  *
  * Every value can be overridden with an environment variable of the same
  * name (Vercel → Project → Settings → Environment Variables), so secrets such
