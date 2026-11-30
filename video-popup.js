@@ -8,13 +8,13 @@
   window.__drVideoPopup = true;
 
   var CONFIG = {
-    delayMs: 15000,
-    videoSrc: 'uploads/videos/arabic-intro.mp4',
-    posterSrc: 'uploads/videos/arabic-intro-poster.jpg',
+    delayMs: 5000,
+    videoSrc: '/uploads/videos/arabic-intro.mp4',
+    posterSrc: '/uploads/videos/arabic-intro-poster.jpg',
     title: 'مرحباً بكم في الهند',
     subtitle: 'رسالة ترحيب خاصة للمرضى القادمين من الدول العربية',
     ctaText: 'احجز استشارتك',
-    ctaHref: 'index.php#appointment',
+    ctaHref: '/#appointment',
     // Set to true to show the popup only once per browser session
     // instead of on every page.
     oncePerSession: false

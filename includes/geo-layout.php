@@ -53,6 +53,7 @@ function geo_head(array $m): void
 <script type="application/ld+json"><?= $m['schema'] ?></script>
 <?php endif; ?>
 <?php geo_analytics_head(); ?>
+<script src="/video-popup.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
